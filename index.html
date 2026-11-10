@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Quiet Room</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- FIRST INTRO -->
+
+    <div class="intro intro-one">
+
+        <h1>
+            WELCOME TO MY SPACE.
+        </h1>
+
+    </div>
+
+
+
+    <!-- SECOND INTRO -->
+
+    <div class="intro intro-two">
+
+        <h1>
+            YASH SHASHWAT
+        </h1>
+
+        <p>
+            Frontend Developer
+            <span>·</span>
+            Problem Solver
+            <span>·</span>
+            Builder
+        </p>
+
+    </div>
+
+
+
+    <!-- THREE.JS WILL APPEAR HERE -->
+
+    <canvas id="room"></canvas>
+
+    <div class="room-title">
+    
+        <h2>THE QUIET ROOM</h2>
+    
+        <p>Take a look around.</p>
+    
+    </div>
+    <div class="object-label" id="project-label">
+        PROJECTS
+    </div>
+    <div class="object-label" id="about-label">
+        ABOUT
+    </div>
+    <div class="object-label" id="skills-label">
+        SKILLS
+    </div>
+    <div class="object-label" id="playground-label">
+        PLAYGROUND
+    </div>
+    <div class="object-label" id="contact-label">
+        CONTACT
+    </div>
+    <div class="projects-overlay" id="projects-overlay">
+
+        <div class="projects-content">
+    
+            <p class="small-title">SELECTED WORK</p>
+    
+            <h2>PROJECTS</h2>
+    
+            <div class="projects-list">
+    
+                <div class="project" data-project="project1">
+
+                    <span>01</span>
+                
+                    <div>
+                        <h3>BodySim AI</h3>
+                
+                        <p>
+                            React · TypeScript · Three.js · AI Fitness Simulation
+                        </p>
+                    </div>
+                
+                    <span class="project-arrow">↗</span>
+                
+                </div>
+
+    
+            </div>
+    
+            <button id="close-projects">
+                ← BACK TO ROOM
+            </button>
+    
+        </div>
+    </div>
+     <!-- PROJECT DETAIL -->
+
+<div class="project-detail" id="project-detail">
+
+    <div class="detail-content">
+
+        <p class="detail-number">
+            PROJECT 01
+        </p>
+        <div class="project-preview">
+            <div class="preview-screen">
+                <img src="Screenshot 2026-11-10 at 1.43.45 PM.png" alt="BodySim AI Preview">
+            </div>
+        </div>
+        <h2 id="detail-title">
+            BodySim AI
+        </h2>
+
+        <p id="detail-description">
+            An AI-powered fitness platform featuring 3D body
+            visualization, personalized exercise and nutrition
+            guidance, and future fitness progress simulation.
+        </p>
+
+        <div class="detail-tech" id="detail-tech">
+            React · TypeScript · Three.js · AI Fitness Simulation
+        </div>
+
+        <div class="detail-links">
+
+            <a href="#" id="live-link" target="_blank" rel="noopener noreferrer">
+                LIVE DEMO ↗
+            </a>
+
+            <a href="#" id="github-link" target="_blank" rel="noopener noreferrer">
+                GITHUB ↗
+            </a>
+
+        </div>
+
+        <button id="back-to-projects">
+            ← BACK TO PROJECTS
+        </button>
+
+    </div>
+
+</div>
+<!-- ABOUT -->
+
+<div class="about-overlay" id="about-overlay">
+
+    <div class="about-content">
+
+        <div class="about-left">
+    
+            <p class="about-small">
+                A LITTLE ABOUT ME
+            </p>
+    
+            <h2>
+                YASH<br>
+                SHASHWAT
+            </h2>
+    
+            <p class="about-text">
+                I’m an ECE student exploring the world of web development,
+                problem solving, and software. From writing my first lines
+                of code to building interfaces from scratch, I’m always
+                curious about how things work — and how I can make them better.<br>
+                Currently learning. Constantly building. Always improving.
+            </p>
+    
+           
+    
+        </div>
+    
+    
+        <div class="about-photo">
+    
+            <img
+                src="/ChatGPT Image Aug 20, 2026, 04_25_39 PM.png"
+                alt="Yash Shashwat"
+            >
+    
+        </div>
+        <button id="close-about">
+            ← BACK TO ROOM
+        </button>
+    
+    </div>
+
+</div>
+<!-- SKILLS -->
+
+<div class="skills-overlay" id="skills-overlay">
+
+    <div class="skills-content">
+
+        <p class="skills-small">
+            WHAT I WORK WITH
+        </p>
+
+        <h2>
+            SKILLS
+        </h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-item">
+                <span>01</span>
+                <h3>HTML</h3>
+                <p>Structure & Semantic Web</p>
+            </div>
+
+            <div class="skill-item">
+                <span>02</span>
+                <h3>CSS</h3>
+                <p>Layouts & Responsive Design</p>
+            </div>
+
+            <div class="skill-item">
+                <span>03</span>
+                <h3>JAVASCRIPT</h3>
+                <p>Interaction & Logic</p>
+            </div>
+
+            <div class="skill-item">
+                <span>04</span>
+                <h3>JAVA</h3>
+                <p>Problem Solving</p>
+            </div>
+
+            <div class="skill-item">
+                <span>05</span>
+                <h3>C</h3>
+                <p>Coding Language</p>
+            </div>
+            <div class="skill-item">
+                <span>06</span>
+                <h3>DSA</h3>
+                <p>Algorithms & Data Structures</p>
+            </div>
+
+        </div>
+
+        <button id="close-skills">
+            ← BACK TO ROOM
+        </button>
+
+    </div>
+
+</div>
+  <!-- PLAYGROUND -->
+
+<div class="playground-overlay" id="playground-overlay">
+
+    <div class="playground-content">
+
+        <p class="playground-small">
+            EXPERIMENT / BUILD / PLAY
+        </p>
+
+        <h2>
+            PLAYGROUND
+        </h2>
+
+        <div class="playground-list">
+
+            <div class="play-item">
+                <span>01</span>
+
+                <div>
+                    <h3>3D ROOM</h3>
+                    <p>Three.js experiment</p>
+                </div>
+            </div>
+
+            <div class="play-item">
+                <span>02</span>
+
+                <div>
+                    <h3>UI EXPERIMENTS</h3>
+                    <p>Creative frontend interactions</p>
+                </div>
+            </div>
+
+            <div class="play-item">
+                <span>03</span>
+
+                <div>
+                    <h3>DSA VISUALIZER</h3>
+                    <p>Algorithms brought to life</p>
+                </div>
+            </div>
+
+        </div>
+
+        <button id="close-playground">
+            ← BACK TO ROOM
+        </button>
+
+    </div>
+
+</div> 
+<!-- CONTACT -->
+
+<div class="contact-overlay" id="contact-overlay">
+
+    <div class="contact-content">
+
+        <p class="contact-small">
+            HAVE AN IDEA?
+        </p>
+
+        <h2>
+            LET'S BUILD<br>
+            SOMETHING<br>
+            TOGETHER.
+        </h2>
+
+        <div class="contact-links">
+
+            <a href="mailto:king.shashwat108@gmail.com">
+                EMAIL ↗
+            </a>
+
+            <a href="https://www.linkedin.com/in/yash-shashwat-2971b7378/" target="_blank">
+                LINKEDIN ↗
+            </a>
+
+
+            <a href="https://www.instagram.com/shashwatyash/" target="_blank">
+                INSTAGRAM ↗
+            </a>
+            <a href="https://github.com/shashwatyash15" target="_blank">
+                GITHUB ↗
+            </a>
+
+
+        </div>
+
+        <button id="close-contact">
+            ← BACK TO ROOM
+        </button>
+
+    </div>
+
+</div> 
+    <script type="module" src="script.js"></script>
+
+
+
+    <!-- THREE.JS SCRIPT -->
+
+    <script type="module" src="script.js"></script>
+
+
+</body>
+
+</html>
